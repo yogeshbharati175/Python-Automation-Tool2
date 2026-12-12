@@ -53,5 +53,3 @@ Add or edit student rows in `students.csv`, then run the program again.
 ## Python concepts
 Functions, CSV file handling, dictionaries, lists, loops, conditions, validation, exception handling and file writing.
 
-## Author
-Add your name here.
