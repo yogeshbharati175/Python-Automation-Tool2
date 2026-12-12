@@ -1,0 +1,14 @@
+STUDENT MARKS SUMMARY REPORT
+================================
+Generated: 2026-12-12 18:57:32
+Total students: 4
+Passed: 3
+Failed: 1
+Class average: 70.25%
+
+INDIVIDUAL RESULTS
+--------------------------------
+Amit: 77.33% - Pass
+Priya: 91.67% - Pass
+Rahul: 38.33% - Fail
+Sneha: 73.67% - Pass
